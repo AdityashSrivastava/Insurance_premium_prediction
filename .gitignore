@@ -1,0 +1,13 @@
+# Virtual environment
+myenv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets (if you add any later)
+.env
+
+# VS Code settings (optional, keeps your local editor tweaks private)
+.vscode/
